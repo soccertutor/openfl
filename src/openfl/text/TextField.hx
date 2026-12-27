@@ -3579,7 +3579,7 @@ class TextField extends InteractiveObject
 			__setRenderDirty();
 		}
 
-		if (LocaleID.RTL_LANGUAGES.contains(value))
+		if (LocaleID.RTL_LANGUAGES.indexOf(value) != -1)
 		{
 			textDirection = RIGHT_TO_LEFT;
 		}
