@@ -735,7 +735,7 @@ class TextField extends InteractiveObject
 	public var script(get, set):TextScript;
 	public var language(get, set):String;
 
-	@:noCompletion private var __textDirection:TextDirection;
+	@:noCompletion private var __textDirection:TextDirection = INVALID;
 	@:noCompletion private var __wordSelection:Bool;
 	@:noCompletion private var __lineSelection:Bool;
 	@:noCompletion private var __specialSelectionInitialIndex:Int;

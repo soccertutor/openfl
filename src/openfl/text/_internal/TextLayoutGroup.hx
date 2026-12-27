@@ -28,7 +28,7 @@ class TextLayoutGroup
 	public var startIndex:Int;
 	public var width:Float;
 	public var firstLineOfParagraph:Bool;
-	public var _textDirection:TextLayout.TextDirection;
+	public var _textDirection:TextLayout.TextDirection = INVALID;
 
 	public function new(format:TextFormat, startIndex:Int, endIndex:Int)
 	{

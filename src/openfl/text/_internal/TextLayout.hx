@@ -567,7 +567,8 @@ class TextLayout
 	#if lime
 	@:to public inline function toHBScript():HBScript
 	{
-		return this.charCodeAt(0) << 24 | this.charCodeAt(1) << 16 | this.charCodeAt(2) << 8 | this.charCodeAt(3);
+		// GUESS is the empty tag: charCodeAt past the end is null, which neko refuses to shift (cpp reads it as 0)
+		return this == GUESS ? HBScript.INVALID : this.charCodeAt(0) << 24 | this.charCodeAt(1) << 16 | this.charCodeAt(2) << 8 | this.charCodeAt(3);
 	}
 	#end
 
